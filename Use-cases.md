@@ -1,3 +1,5 @@
+[Wiki](./) >
+
 # Диаграмма
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/J7UwSVsiwzI/0.jpg)](https://www.youtube.com/watch?v=J7UwSVsiwzI)
 # Сценарии
